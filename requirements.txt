@@ -1,0 +1,8 @@
+torch
+torchvision
+tensorflow
+keras
+scikit-learn
+matplotlib
+split-folders
+Pillow
